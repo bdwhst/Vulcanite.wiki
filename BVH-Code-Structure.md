@@ -1,6 +1,6 @@
 BVH is an important acceleration structure used before cluster culling stage. Different from classical BVH acceleration in raytracing, which usually stores the bounding box of world coordinate of enclosed primitives, BVH in Nanite(and Vulcanite) stores more information. 
 
-### NaniteBVHNode
+## NaniteBVHNode
 
 ```cpp
 struct NaniteBVHNode
