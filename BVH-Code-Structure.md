@@ -41,16 +41,16 @@ struct NaniteBVHNode
     - `INVALID`: Default value when uninitialized.
     - `VIRTUAL_NODE`: Virtual node. Do not store actual mesh information. Used as a dummy node for a more convenient node traversal implementation.
         - `VIRTUAL_NODE` will be used as the root node for LOD mesh, mesh, and scene.
-```
-SceneNode(VIRTUAL_NODE)
-|
-|- MeshNode(VIRTUAL_NODE)
-   |
-   |- LOD0Node(VIRTUAL_NODE)
-      |
-      |- Node0(NODE)
-...
-```
+	```
+	SceneNode(VIRTUAL_NODE)
+	|
+	|- MeshNode(VIRTUAL_NODE)
+	   |
+	   |- LOD0Node(VIRTUAL_NODE)
+	      |
+	      |- Node0(NODE)
+	...
+	```
     - `NODE`: Any non-leaf, non-virtual, and initialized node.
     - `LEAF`: Node that does not have any children nodes.
 
